@@ -6,6 +6,7 @@ A lightweight, premium-looking AI chatbot built with **Python**, **Streamlit**, 
 
 ## Features
 
+- **Default Gemini model:** `gemini-3.5-flash-lite` (with `gemini-3.1-flash-lite` and `gemini-flash-lite-latest` selectable in **Settings**).
 - Dark-mode commercial UI with purple-to-blue gradient accents and responsive layout (desktop, tablet, mobile).
 - Collapsible sidebar with **AURA AI** branding, **New Chat**, **Recent Chats** (session history), **Clear Chat**, **Settings** (model & creativity), and Gemini-powered indicator.
 - Interactive welcome screen with 4 clickable suggestion cards.
@@ -52,3 +53,4 @@ README.md
 - **Start Command:** `streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true`
 - **Health Check Path:** `/_stcore/health`
 - **Environment Variable:** Set `GEMINI_API_KEY` in the Render dashboard (never commit real keys).
+- **Recommended Python:** 3.11+ (tested on 3.14).
